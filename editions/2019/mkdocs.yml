@@ -17,9 +17,15 @@ extra:
       lang: fr
     - name: Greek (Greece)
       lang: el-gr
+    - name: Italiano
+      lang: it
     - name: Português (Brasil)
       lang: pt-BR
     - name: Português (Portugal)
       lang: pt-pt
     - name: Russian
       lang: ru
+    - name: Spanish
+      lang: es
+    - name: Türkçe
+      lang: tr
